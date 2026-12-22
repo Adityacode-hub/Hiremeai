@@ -1,0 +1,24 @@
+
+[project]
+name = "hiremeai"
+version = "0.1.0"
+description = "AI-Powered hiring assistance"
+readme = "README.md"
+authors = [
+    { name = "aditya", email = "134756409+Adityacode-hub@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "groq",
+    "python-dotenv",
+    "pypdf",
+    "python-docx",
+    "pydantic>=2.14.4",
+    "python-multipart>=0.0.37",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
